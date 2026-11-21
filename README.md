@@ -1,5 +1,7 @@
 # Hanzo AML
 
+[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/aml&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/aml&ref=main&action=edit) [![Deploy with Hanzo](https://hanzo.app/badges/deploy-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/aml&ref=main&action=deploy)
+
 Real-time AML/CFT transaction monitoring, sanctions screening and case management —
 the Hanzo-branded deployment of the canonical [`luxfi/aml`](https://git.hanzo.ai/luxfi/aml)
 engine, the way `hanzoai/kms` is the Hanzo deployment of `luxfi/kms`.
